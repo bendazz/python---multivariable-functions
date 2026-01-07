@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Multivariable Functions Practice</title>
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- KaTeX CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.10/dist/katex.min.css">
+  <!-- KaTeX core and auto-render plugin -->
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.10/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.10/dist/contrib/auto-render.min.js"></script>
+</head>
+<body>
+  <header>
+    <div style="display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap;">
+      <div>
+        <h1 style="margin:0">Multivariable Functions Practice</h1>
+        <p class="subtitle" style="margin:4px 0 0">Ten quick questions. Write your work, then reveal the answer.</p>
+      </div>
+      <button id="regen" class="reveal" type="button" title="Generate another 10 questions">New 10 Questions</button>
+    </div>
+  </header>
+
+  <main id="app" class="container" aria-live="polite"></main>
+
+  <footer>
+    <p>Math rendered with KaTeX. Inline math uses $...$ and display math uses $$...$$.</p>
+  </footer>
+
+  <script defer src="script.js"></script>
+</body>
+</html>
